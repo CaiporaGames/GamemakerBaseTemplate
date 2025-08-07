@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_fsm_init",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_fsm_init",
+  "parent":{
+    "name":"FSM",
+    "path":"folders/Scripts/FSM.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

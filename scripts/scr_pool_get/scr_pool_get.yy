@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_pool_get",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_pool_get",
+  "parent":{
+    "name":"Pooling",
+    "path":"folders/Scripts/Pooling.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

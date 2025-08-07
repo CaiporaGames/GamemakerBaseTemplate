@@ -1,0 +1,11 @@
+# GameMaker Studio
+*.yyz
+*.log
+*.tmp
+*.sln
+*.user
+*.db
+*.backup
+*.autosave
+.idea/
+.vscode/

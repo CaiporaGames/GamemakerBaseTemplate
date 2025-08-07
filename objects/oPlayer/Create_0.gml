@@ -1,3 +1,8 @@
+// Physics properties
+gravity = 0;
+hspeed = 0;
+vspeed = 0;
+
 fsm = new FSM(id);
 show_debug_message("Adding IDLE...");
 fsm.add_state("IDLE", scr_player_state_idle);

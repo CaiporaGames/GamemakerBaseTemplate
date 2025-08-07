@@ -26,11 +26,11 @@
   "properties":[],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
-  "solid":false,
+  "solid":true,
   "spriteId":{
-    "name":"scr_player_run",
-    "path":"sprites/scr_player_run/scr_player_run.yy",
+    "name":"Square",
+    "path":"sprites/Square/Square.yy",
   },
   "spriteMaskId":null,
-  "visible":true,
+  "visible":false,
 }

@@ -1,14 +1,13 @@
-fsm.update();
-
-if (keyboard_check_pressed(vk_space)) {
-    scr_eventbus_emit("player_jump", null);
+// === DEBUG MOVEMENT — move with arrow keys into the ground ===
+if (keyboard_check(vk_left)) {
+    if (!place_meeting(x - 1, y, oGround)) x -= 1;
 }
-if (keyboard_check_pressed(ord("Z"))) {
-    var b = scr_pool_get("bullet");
-    if (b != noone) {
-        b.x = x;
-        b.y = y;
-        b.direction = image_angle;
-        b.speed = 8;
-    }
+if (keyboard_check(vk_right)) {
+    if (!place_meeting(x + 1, y, oGround)) x += 1;
+}
+if (keyboard_check(vk_up)) {
+    if (!place_meeting(x, y - 1, oGround)) y -= 1;
+}
+if (keyboard_check(vk_down)) {
+    if (!place_meeting(x, y + 1, oGround)) y += 1;
 }

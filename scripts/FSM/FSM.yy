@@ -1,9 +1,9 @@
 {
   "$GMScript":"v1",
-  "%Name":"scr_fsm_init",
+  "%Name":"FSM",
   "isCompatibility":false,
   "isDnD":false,
-  "name":"scr_fsm_init",
+  "name":"FSM",
   "parent":{
     "name":"FSM",
     "path":"folders/Scripts/FSM.yy",

@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"scr_player_state_idle",
   "parent":{
-    "name":"FSM",
-    "path":"folders/Scripts/FSM.yy",
+    "name":"PlayerStates",
+    "path":"folders/Scripts/PlayerStates.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

@@ -4,9 +4,9 @@
 /// @param callback The function or lambda to call when the event fires
 
 function scr_eventbus_subscribe(_event, _callback) {
-    if (!is_array(global.EventBus[_event])) {
-        global.EventBus[_event] = [];
+    if (!ds_map_exists(global.EventBus, _event)) {
+        global.EventBus[? _event] = [];
     }
 
-    array_push(global.EventBus[_event], _callback);
+    array_push(global.EventBus[? _event], _callback);
 }
